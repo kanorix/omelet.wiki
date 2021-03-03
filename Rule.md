@@ -13,11 +13,11 @@
 ## commitメッセージ
 
 ```
-[{commit-type}] {要約(日本語でOK)} 
+[{prefix}] {要約(日本語でOK)} 
 [update] 検索機能の追加
 ```
 
-|commit-type|どんなとき|
+|prefix|どんなとき|
 |:--:|:--:|
 |`add`|ファイル追加|
 |`update`|機能追加|
